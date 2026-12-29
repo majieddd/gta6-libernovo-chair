@@ -1,4 +1,17 @@
 .wide { margin-top:14px; }
+.tabs { position:static; border:0; margin:0 0 22px; padding:0; }
+.tabs a { padding:7px 16px; }
+.now { font-variant-numeric:tabular-nums; margin:10px 0 0; min-height:1.5em; }
+.parts { list-style:none; margin:28px 0 0; padding:0; }
+.part { display:grid; grid-template-columns:260px minmax(0, 1fr); gap:18px; padding:18px 0; border-top:1px solid var(--line); }
+.part img { width:100%; height:auto; border-radius:8px; display:block; }
+.part h2 { font-size:17px; }
+.part p { margin:6px 0; }
+.part[aria-current] h2::after { content:"Playing"; font-size:12px; font-weight:600; color:var(--bg); background:var(--fg); border-radius:999px; padding:1px 9px; }
+summary { cursor:pointer; font-size:14px; padding:4px 0; }
+details table { font-size:13px; }
+details td { padding:7px 12px 7px 0; word-break:break-word; }
+details td:last-child { white-space:nowrap; word-break:normal; padding-right:0; }
 .beats { list-style:none; margin:14px 0 0; padding:0; columns:2; column-gap:28px; }
 .beats li { break-inside:avoid; padding:5px 0; font-size:14px; display:flex; gap:10px; align-items:baseline; }
 .beats button { font-variant-numeric:tabular-nums; min-width:58px; }
@@ -9,5 +22,5 @@
 .scroll th:first-child, .scroll td:first-child { position:sticky; left:0; background:var(--bg); }
 .n { font-variant-numeric:tabular-nums; white-space:nowrap; }
 button:focus-visible, a:focus-visible, .scroll:focus-visible { outline:2px solid var(--fg); outline-offset:2px; }
-@media (max-width:720px) { .beats { columns:1; } .path { flex-direction:column; } .path code { width:100%; } .beats button { padding:8px 12px; }
+@media (max-width:720px) { .part { grid-template-columns:1fr; gap:10px; } .part button { padding:8px 14px; } summary { padding:8px 0; } .beats { columns:1; } .path { flex-direction:column; } .path code { width:100%; } .beats button { padding:8px 12px; }
   .scroll table { min-width:0; width:auto; } .scroll td:first-child { min-width:124px; } }

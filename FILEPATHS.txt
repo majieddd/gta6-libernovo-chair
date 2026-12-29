@@ -92,6 +92,8 @@ No other camera shows Kat then: Tanner's camera had no signal, Alan's and Shawn'
 Alex's file has game sound only at that point, so clip 09 carries Kat's mic. That mic is very quiet in the original, so 08 and 09 have it raised 26 dB with light noise reduction.
 
 FILES IN THIS FOLDER
+00_CHRONOLOGICAL_CUT.mp4     everything in the order it happened, one cut using the best camera at each point, 8 min 18 s
+CUT_LIST.txt                 the original file and time of every shot in that cut
 00_THE_FALL_each_angle.mp4   the fall from all seven cameras, one after another
 00_ALL_ANGLES_SYNCED.mp4     the whole moment, all seven cameras on one screen, with each original file's clock
 01 to 07                     the whole moment from each camera, 6 min 15 s, all starting at the same instant (stack them and they are in sync)
