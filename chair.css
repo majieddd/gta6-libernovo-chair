@@ -1,0 +1,13 @@
+.wide { margin-top:14px; }
+.beats { list-style:none; margin:14px 0 0; padding:0; columns:2; column-gap:28px; }
+.beats li { break-inside:avoid; padding:5px 0; font-size:14px; display:flex; gap:10px; align-items:baseline; }
+.beats button { font-variant-numeric:tabular-nums; min-width:58px; }
+.scroll { overflow-x:auto; }
+.scroll table { min-width:860px; font-size:13px; }
+.scroll th { width:auto; }
+.scroll td:first-child { min-width:220px; }
+.scroll th:first-child, .scroll td:first-child { position:sticky; left:0; background:var(--bg); }
+.n { font-variant-numeric:tabular-nums; white-space:nowrap; }
+button:focus-visible, a:focus-visible, .scroll:focus-visible { outline:2px solid var(--fg); outline-offset:2px; }
+@media (max-width:720px) { .beats { columns:1; } .path { flex-direction:column; } .path code { width:100%; } .beats button { padding:8px 12px; }
+  .scroll table { min-width:0; width:auto; } .scroll td:first-child { min-width:124px; } }
